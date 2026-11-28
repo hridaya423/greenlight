@@ -1,0 +1,77 @@
+.quartz {
+  --ink-c: 25% 0.022 268;
+  --text-on-field-c: 25% 0.022 268;
+  --paper-c: 99.4% 0.003 95;
+  --grey-c: 96.2% 0.006 95;
+  --canvas-c: 98.5% 0.004 95;
+  --line-frame-alpha: 0.11;
+  --shadow-alpha: 0.14;
+  --radius-inner: 8px;
+  --radius-soft: 12px;
+  --radius-frame: 18px;
+  --hue-5-mark: oklch(81% 0.105 162);
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --font-sans: ui-rounded, "SF Pro Rounded", ui-sans-serif, system-ui, sans-serif;
+  --type-heading-lg: 500 32px/38px var(--font-sans);
+  --type-heading: 500 24px/30px var(--font-sans);
+  --type-heading-sm: 500 20px/26px var(--font-sans);
+  --type-heading-xs: 500 16px/22px var(--font-sans);
+  --type-body-lg: 400 16px/24px var(--font-sans);
+  --type-body: 400 14px/21px var(--font-sans);
+  --type-body-sm: 400 13px/19px var(--font-sans);
+  --type-button: 500 16px/20px var(--font-sans);
+  --type-label: 500 14px/18px var(--font-sans);
+  --type-label-sm: 500 12px/16px var(--font-sans);
+  --elev-overlay: 0 0 0 1px var(--line-frame), 0 20px 48px -16px oklch(var(--text-on-field-c) / var(--shadow-alpha)), 0 4px 12px -6px oklch(var(--text-on-field-c) / calc(var(--shadow-alpha) * 0.6));
+}
+
+@keyframes settle {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+.chat .mine {
+  padding: var(--space-3) var(--space-4);
+  background: var(--surface-card);
+  box-shadow: none;
+}
+
+.chat .ask-card,
+.chat .theirs > .say,
+.chat .subtitle {
+  animation: settle var(--dur-base) var(--ease-step);
+}
+
+.chat .ask-body {
+  padding: var(--space-5);
+  box-shadow: none;
+}
+
+.chat .suggestion {
+  padding: var(--space-4);
+}
+
+.chat .subtitle span {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-soft);
+}
+
+.chat .btn {
+  padding: 0 var(--space-5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chat .ask-card,
+  .chat .theirs > .say,
+  .chat .subtitle {
+    animation: none;
+  }
+}
+
+.chat .ring.hold,
+.chat .ring.exec {
+  box-shadow: var(--ring-thumb);
+}

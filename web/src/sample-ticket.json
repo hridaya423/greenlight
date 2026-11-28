@@ -1,0 +1,105 @@
+{
+  "id": "sample",
+  "target": "nopcommerce",
+  "question": "How do I add a new manufacturer called One Take Test?",
+  "language": "en",
+  "customer": "Alex at Northwind",
+  "state": "awaiting_approval",
+  "created_at": "2026-11-28T11:18:12Z",
+  "session_id": "e565a372-8d93-4f2f-a003-06aba4eb4fe1",
+  "agent_view_url": null,
+  "live_steps": [],
+  "film": {
+    "ticket_id": "sample",
+    "question": "How do I add a new manufacturer called One Take Test?",
+    "language": "en",
+    "title": "Add a manufacturer",
+    "shots": [
+      {
+        "index": 0,
+        "kind": "click",
+        "image": "/media/runs/sample/shots/04.png",
+        "x": 0.069,
+        "y": 0.148,
+        "element": "Catalog menu item in the left sidebar",
+        "typed": null,
+        "caption": "Open Catalog in the left menu.",
+        "audio": null,
+        "duration_ms": 2600,
+        "page_url": "https://admin-demo.nopcommerce.com/Admin"
+      },
+      {
+        "index": 1,
+        "kind": "click",
+        "image": "/media/runs/sample/shots/05.png",
+        "x": 0.084,
+        "y": 0.235,
+        "element": "Manufacturers menu item in the left sidebar under Catalog",
+        "typed": null,
+        "caption": "Choose Manufacturers.",
+        "audio": null,
+        "duration_ms": 2600,
+        "page_url": "https://admin-demo.nopcommerce.com/Admin"
+      },
+      {
+        "index": 2,
+        "kind": "click",
+        "image": "/media/runs/sample/shots/06.png",
+        "x": 0.611,
+        "y": 0.073,
+        "element": "Blue \"Add new\" button at the top of the Manufacturers page",
+        "typed": null,
+        "caption": "Click Add new at the top of the list.",
+        "audio": null,
+        "duration_ms": 2600,
+        "page_url": "https://admin-demo.nopcommerce.com/Admin/Manufacturer/List"
+      },
+      {
+        "index": 3,
+        "kind": "type",
+        "image": "/media/runs/sample/shots/07.png",
+        "x": 0.688,
+        "y": 0.226,
+        "element": "Name input field in the Manufacturer info section",
+        "typed": "One Take Test",
+        "caption": "Type the manufacturer name, One Take Test.",
+        "audio": null,
+        "duration_ms": 2600,
+        "page_url": "https://admin-demo.nopcommerce.com/Admin/Manufacturer/Create"
+      },
+      {
+        "index": 4,
+        "kind": "approval",
+        "image": "/media/runs/sample/shots/08.png",
+        "x": 0.782,
+        "y": 0.073,
+        "element": "Save",
+        "typed": null,
+        "caption": "Everything is filled in. I stopped here, nothing is saved yet.",
+        "audio": null,
+        "duration_ms": 4000,
+        "page_url": "https://admin-demo.nopcommerce.com/Admin/Manufacturer/Create"
+      }
+    ],
+    "total_duration_ms": 14400
+  },
+  "approval": {
+    "summary": "Added a new manufacturer named \"One Take Test\" in the Manufacturers section.",
+    "final_button": "Save",
+    "x": 0.782,
+    "y": 0.073
+  },
+  "result": null,
+  "metrics": {
+    "run": {
+      "steps": 9,
+      "seconds": 98.0,
+      "input_tokens": 120000
+    },
+    "remembered": false,
+    "baseline": null
+  },
+  "route": null,
+  "route_repaired": false,
+  "error": null
+}
