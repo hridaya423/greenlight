@@ -99,3 +99,12 @@ Breadth across products, "onboarding is a URL". The use case must be obvious to 
 - Checked by measuring where sound is present and by transcribing the final audio locally with whisper.cpp tiny.en: all ten lines present, in order, no overlaps.
 - Known: the voiceover says "99 seconds as an average to 37"; the measured fact is one task before and after warm start. The on-screen card states it correctly.
 - Remaining: form rules, go-ahead and name for a public repo, submit before 16:00.
+
+## 15:40 Submitted
+
+- Video v12 (63.5 s): "Works anywhere" card now shows three example questions (cancel subscription, pay bill, flight check-in). In `demo/greenlight-demo.mp4`.
+- Pushed `main` to the public GitHub repo `greenlight`.
+- Video hosted on Google Drive, anyone with the link can view (checked signed out, HTTP 200).
+- H Showcase: submitted, page said "Thanks, Greenlight is in review", tagged London Hackathon. No project URL exists until an admin lists it.
+- Encode "Checkpoint 2/2: Final submission": saved ("Success! Your submission has been saved."). Live product link left blank. Editable via "View / Edit Submission" until 16:00.
+- Remaining: finalist pitch at 17:15 if selected. Server start command is in the README.
